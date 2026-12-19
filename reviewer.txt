@@ -1,0 +1,1 @@
+Andreas Henneberg, independent verifier, with the role limited to checking the private files and the list rule against the published protocol and hashes.

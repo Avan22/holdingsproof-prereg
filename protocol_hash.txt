@@ -1,0 +1,2 @@
+SHA-256 of docs/protocol.md as committed at the commit the split ran at, 35da1fb, on Saturday 19 December 2026
+6c4305da68cfab655e42f1304ccf5b36f9ad0bc1447fdc8e398b59fe67cb0c89
