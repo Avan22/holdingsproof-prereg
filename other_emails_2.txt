@@ -1,0 +1,36 @@
+Emails outside the test, a second part, added on Friday 25 December 2026, before any email of the test.
+
+The first part, other_emails.txt, lets the emails of section 6 item 11 do three things. Within
+the same limits, and from the day given here or a later one the founder sets, they may also do
+six more.
+
+4. From Tuesday 5 January 2027, tell a company that files no Form 13F of a report of its own to
+   the SEC before the day it falls due. This note is free.
+5. From Monday 11 January 2027, go to a law firm that such a company's Form S-3, its prospectus
+   or its sales agreement names as counsel to the company or to the banks that sell its shares.
+   The firm acts for no unit in either arm, as far as public filings show, and such an email
+   names no company. It may give the number of all companies that name the firm in such papers,
+   of the ones with a late or missing report and of their forms that end in 2027, and offer a
+   list of the days on which the forms end and a check of those companies' own reports, once or
+   for a year. A company among them that files a Form 13F gets no email itself under this part.
+6. From Thursday 18 February 2027, tell a company that files no Form 13F the day from which its
+   own reports open Form S-3 to it, for the first time or once more, or the day on which its Form
+   S-3 ends, and offer a check of its own reports or of their due days, once or for a year.
+7. From Monday 4 January 2027, tell a company that files no Form 13F, and that has promised in a
+   filing to register securities it sold in private or that updates a prospectus on Form S-1 by
+   supplements, what Form S-3 asks of its own reports, and offer a check of those reports, once
+   or for a year.
+8. From Monday 11 January 2027, write to a company that files no Form 13F and whose own Form 8-K
+   says that the statements of a bought business follow by amendment, before the last day on
+   which they are due, and offer a check of its own reports, once or for a year.
+9. From Monday 1 February 2027, go to an agency that a company which files no Form 13F names in
+   its own releases as its contact for investors. The agency files no Form 13F either and acts
+   for no unit in either arm, as far as public filings show, and such an email names no company.
+   It may give the number of all companies that name the agency in such releases, of the ones
+   with a late or missing report and of their Forms S-3 that end in 2027, and offer a list of
+   the days on which their Forms 10-K fall due and their Forms S-3 end, and a check of those
+   companies' own reports, once or for a year. A company among them that files a Form 13F gets
+   no email itself under this part.
+
+What the first part says of payments holds for these emails too. No arm, date, count or line of
+the test changes.
